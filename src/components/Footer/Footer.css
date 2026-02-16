@@ -1,0 +1,127 @@
+.Fotter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    justify-items: center;
+    margin: 20px 0px;
+}
+
+.fotter-text {
+    font-size: 40px;
+    width: 50%;
+    text-align: center;
+}
+
+.Footer-buttons * {
+    margin: 0px 20px;
+}
+
+.Fotter-bottom-container {
+    background-color: #323232;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 3px;
+}
+
+.Fotter-bottom {
+    width: 99vw;
+    padding: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.5s ease;
+
+}
+
+.Footer-buttons img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.Fotter-bottom-left {
+    width: 50%;
+    margin-bottom: 10px;
+}
+
+.Fotter-bottom-left p {
+    margin: 20px 0px;
+}
+
+.Fotter-bottom-left-buttons * {
+    margin: 0px 10px;
+}
+
+.Fotter-bottom-right {
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.right-left h3 {
+    font-size: xx-large;
+    margin-bottom: 20px;
+}
+
+.right-right h3 {
+    font-size: xx-large;
+    margin-bottom: 20px;
+}
+
+.Fotter-bottom-right p {
+    margin-bottom: 10px;
+}
+
+.Fotter-text {
+    margin: 15px 0px 2px 0px;
+    text-align: center;
+}
+
+.Fotter hr {
+    width: 80vw;
+    margin: auto;
+}
+
+@media (max-width: 900px) {
+    .Fotter-bottom {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Fotter-bottom-left,
+    .Fotter-bottom-right {
+        width: 100%;
+        text-align: center;
+    }
+
+    .Fotter-bottom {
+        width: 99vw;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: all 0.5s ease;
+
+    }
+
+    .fotter-text {
+        font-size: 40px;
+        width: auto;
+        text-align: center;
+    }
+
+}
+
+@media (max-width:650px) {
+
+    .Footer-buttons {
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,131 @@
+.PlaceOrder {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  box-sizing: border-box;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.PlaceOrder-left,
+.PlaceOrder-right {
+  flex: 1;
+  min-width: 320px;
+  max-width: 600px;
+}
+
+.PlaceOrder-left {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.PlaceOrder-left h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+.PlaceOrder-left form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.name,
+.stateCity,
+.zipCodeCountry {
+  display: flex;
+  gap: 15px;
+}
+
+.name input,
+.stateCity input,
+.zipCodeCountry input {
+  flex: 1;
+}
+
+.PlaceOrder-left input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.PlaceOrder-left input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.PlaceOrder-left button {
+  background-color: #4a90e2;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.PlaceOrder-left button:hover {
+  background-color: #3a78c2;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 5px;
+}
+
+.PlaceOrder-right {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .PlaceOrder {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+    width: 100%;
+  }
+
+  .name,
+  .stateCity,
+  .zipCodeCountry {
+    flex-direction: column;
+  }
+
+  .PlaceOrder-left,
+  .PlaceOrder-right {
+    max-width: 100%;
+  }
+}
+@media (max-width: 1540px) {
+
+  .name,
+  .stateCity,
+  .zipCodeCountry {
+    flex-direction: column;
+  }
+
+  .PlaceOrder-left,
+  .PlaceOrder-right {
+    max-width: 100%;
+  }
+}
+@media (max-width: 430px) {
+
+  .PlaceOrder{
+    padding-left: 0px;
+  }
+}

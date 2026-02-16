@@ -1,0 +1,10 @@
+.food_list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    align-content: center;
+    padding: 20px 0px;
+    justify-content: center;
+}
+
+

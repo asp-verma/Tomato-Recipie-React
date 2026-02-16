@@ -1,0 +1,75 @@
+.imgContainer {
+    position: relative;
+}
+
+.addWhite{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    bottom: 3px;
+    right: 0px;
+}
+.count{
+    position: absolute;
+    bottom: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    right: 0px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 2px 3px;
+}
+
+
+.Card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 250px;
+    padding: 10px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    transition: transform 0.3s ease;
+    height: 350px;
+}
+.img{
+    border: none;
+    width: 100%;
+    border-radius: 20px;
+}
+.Card .add{
+    display: flex;
+    position: absolute;
+    padding: 15px 20px;
+    background-color: #fff;
+    border: none;
+    border-radius: 50px;
+    bottom: 0px;
+    z-index: 5;
+
+}
+
+.Card .name{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+}
+
+.Card h3{
+    font-size: 20px;
+}
+
+.name img{
+    height: 20px;
+    width: 100px;
+}
+
+.Card h2{
+    color: tomato;
+    font-size: 20px;
+}
